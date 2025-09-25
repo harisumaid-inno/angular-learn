@@ -35,6 +35,9 @@ export class ApiCallComponent implements OnDestroy {
     makeApiCall() {
         // Just update the skip value, which will trigger the API call
         const currentSkip = this.skipSubject.value ?? 0;
+        if(false){
+            return;
+        }
         this.skipSubject.next(currentSkip + 10);
     }
 
